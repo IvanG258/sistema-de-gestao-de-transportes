@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Terminal de Ônibus</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">🚌</div>
+                <div>
+                    <div>Terminal de Ônibus</div>
+                    <div style="font-size: 0.75rem; opacity: 0.8;">Cidade da Beira</div>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Início</a></li>
+                    <li><a href="viagens.html" class="nav-link">Viagens</a></li>
+                    <li><a href="login.html" class="nav-link active">Entrar</a></li>
+                    <li><a href="registro.html" class="nav-link">Registrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="form-container fade-in">
+            <div class="form-header">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🔐</div>
+                <h2>Entrar</h2>
+                <p>Faça login para acessar sua conta</p>
+            </div>
+
+            <!-- Mensagens de alerta -->
+            <div id="alertContainer"></div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="seu@email.com" required>
+                    <div class="form-error" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha" class="form-label">Senha</label>
+                    <input type="password" id="senha" name="senha" class="form-input" placeholder="Sua senha" required>
+                    <div class="form-error" id="senhaError"></div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full" id="loginBtn">
+                    <span id="loginBtnText">Entrar</span>
+                    <div id="loginSpinner" class="spinner hidden" style="width: 20px; height: 20px;"></div>
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
+                <p style="color: var(--text-secondary);">
+                    Não tem uma conta? 
+                    <a href="registro.html" style="color: var(--primary-color); text-decoration: none; font-weight: 500;">Registre-se aqui</a>
+                </p>
+            </div>
+
+            <!-- Contas de demonstração -->
+            <div style="margin-top: 2rem; padding: 1rem; background: var(--background-color); border-radius: 8px; border: 1px solid var(--border-color);">
+                <h4 style="font-size: 0.875rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Contas de demonstração:</h4>
+                <div style="font-size: 0.75rem; color: var(--text-secondary); line-height: 1.4;">
+                    <p><strong>Admin:</strong> admin@terminal.mz / admin123</p>
+                    <p><strong>Cliente:</strong> joao@email.com / cliente123</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: var(--text-primary); color: white; padding: 2rem 0; margin-top: 4rem;">
+        <div class="container text-center">
+            <div class="flex justify-center items-center gap-2 mb-3">
+                <div class="logo-icon">🚌</div>
+                <span style="font-weight: 600;">Terminal de Ônibus - Beira</span>
+            </div>
+            <p style="opacity: 0.8;">© 2025 Terminal Interprovincial da Beira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/auth.js"></script>
+</body>
+</html>

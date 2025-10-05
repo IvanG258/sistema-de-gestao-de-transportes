@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal de Ônibus - Beira</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🚌</div>
+                <div>
+                    <div>Terminal de Ônibus</div>
+                    <div style="font-size: 0.75rem; opacity: 0.8;">Cidade da Beira</div>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Início</a></li>
+                    <li><a href="pages/viagens.html" class="nav-link">Viagens</a></li>
+                    <li><a href="pages/login.html" class="nav-link">Entrar</a></li>
+                    <li><a href="pages/registro.html" class="nav-link">Registrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Terminal Interprovincial da Beira</h1>
+            <p>Conectando destinos, facilitando viagens</p>
+            <a href="pages/viagens.html" class="hero-cta">
+                🎫 Ver Viagens Disponíveis
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Informações do Terminal -->
+        <section class="grid grid-3 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">📍</div>
+                    <h3 class="card-title">Localização</h3>
+                </div>
+                <div class="card-content">
+                    <p><strong>Terminal Rodoviário da Beira</strong><br>
+                    Avenida das Forças Populares<br>
+                    Cidade da Beira, Sofala</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">📞</div>
+                    <h3 class="card-title">Contato</h3>
+                </div>
+                <div class="card-content">
+                    <p><strong>Telefone:</strong> +258 23 123456<br>
+                    <strong>WhatsApp:</strong> +258 84 123456<br>
+                    <strong>Emergência:</strong> 112</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">👨‍💼</div>
+                    <h3 class="card-title">Gerência</h3>
+                </div>
+                <div class="card-content">
+                    <p><strong>Gerente:</strong> Sr. António Silva<br>
+                    <strong>Email:</strong> gerencia@terminal.mz<br>
+                    <strong>Horário:</strong> 06:00 - 20:00</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nossos Serviços -->
+        <section class="mb-4">
+            <h2 class="text-center mb-4" style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">Nossos Serviços</h2>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🚌</div>
+                        <h3 class="card-title">Transporte Interprovincial</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Viagens regulares para todas as províncias de Moçambique</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>• Ônibus de passageiros</li>
+                            <li>• Carros ligeiros</li>
+                            <li>• Transporte escolar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">💻</div>
+                        <h3 class="card-title">Reservas Online</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Sistema moderno de reservas virtuais</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>• Reserva garantida</li>
+                            <li>• Escolha de assentos</li>
+                            <li>• Confirmação no terminal</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🛡️</div>
+                        <h3 class="card-title">Segurança e Conforto</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Viagens seguras e confortáveis</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li>• Veículos inspecionados</li>
+                            <li>• Motoristas qualificados</li>
+                            <li>• Seguro de viagem</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horários de Funcionamento -->
+        <section class="mb-4">
+            <div class="card" style="max-width: 800px; margin: 0 auto;">
+                <div class="card-header">
+                    <div class="card-icon">🕒</div>
+                    <h3 class="card-title">Horários de Funcionamento</h3>
+                </div>
+                <div class="card-content">
+                    <div class="grid grid-2">
+                        <div>
+                            <h4 style="font-weight: 600; margin-bottom: 0.5rem;">Terminal</h4>
+                            <p><strong>Segunda a Domingo:</strong> 05:00 - 22:00<br>
+                            <strong>Feriados:</strong> 06:00 - 20:00</p>
+                        </div>
+                        <div>
+                            <h4 style="font-weight: 600; margin-bottom: 0.5rem;">Atendimento Online</h4>
+                            <p><strong>24 horas por dia</strong><br>
+                            Reservas e consultas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center mb-4">
+            <div class="card" style="background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)); color: white; border: none;">
+                <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem;">Pronto para sua próxima viagem?</h2>
+                <p style="font-size: 1.125rem; margin-bottom: 2rem; opacity: 0.9;">Faça sua reserva online e garante seu lugar com segurança e comodidade.</p>
+                <div class="flex gap-3 justify-center" style="flex-wrap: wrap;">
+                    <a href="pages/viagens.html" class="btn btn-outline" style="border-color: white; color: white;">Ver Viagens</a>
+                    <a href="pages/registro.html" class="btn" style="background: white; color: var(--primary-color);">Criar Conta</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: var(--text-primary); color: white; padding: 2rem 0; margin-top: 4rem;">
+        <div class="container text-center">
+            <div class="flex justify-center items-center gap-2 mb-3">
+                <div class="logo-icon">🚌</div>
+                <span style="font-weight: 600;">Terminal de Ônibus - Beira</span>
+            </div>
+            <p style="opacity: 0.8;">© 2025 Terminal Interprovincial da Beira. Todos os direitos reservados.</p>
+            <p style="opacity: 0.6; font-size: 0.875rem; margin-top: 0.5rem;">
+                Desenvolvido com ❤️ para facilitar suas viagens
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

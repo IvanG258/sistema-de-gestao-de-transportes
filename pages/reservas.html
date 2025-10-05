@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Reservas - Terminal de Ônibus</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">🚌</div>
+                <div>
+                    <div>Terminal de Ônibus</div>
+                    <div style="font-size: 0.75rem; opacity: 0.8;">Cidade da Beira</div>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html" class="nav-link">Início</a></li>
+                    <li><a href="viagens.html" class="nav-link">Viagens</a></li>
+                    <li><a href="reservas.html" class="nav-link active">Minhas Reservas</a></li>
+                    <!-- Links dinâmicos serão inseridos aqui pelo JavaScript -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="fade-in">
+            <div class="text-center mb-4">
+                <h1 style="font-size: 2.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1rem;">Minhas Reservas</h1>
+                <p style="font-size: 1.125rem; color: var(--text-secondary);">Gerencie suas reservas de viagem. Lembre-se de confirmar no terminal físico.</p>
+            </div>
+
+            <!-- Mensagens de alerta -->
+            <div id="alertContainer"></div>
+
+            <!-- Loading -->
+            <div id="loadingContainer" class="loading">
+                <div class="spinner"></div>
+                <span style="margin-left: 1rem;">Carregando suas reservas...</span>
+            </div>
+
+            <!-- Lista de Reservas -->
+            <div id="reservasContainer" class="hidden">
+                <!-- As reservas serão carregadas dinamicamente aqui -->
+            </div>
+
+            <!-- Mensagem quando não há reservas -->
+            <div id="noReservasMessage" class="hidden text-center">
+                <div class="card" style="max-width: 500px; margin: 0 auto;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">🎫</div>
+                    <h3 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Nenhuma reserva encontrada</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Você ainda não fez nenhuma reserva. Que tal escolher uma viagem?</p>
+                    <a href="viagens.html" class="btn btn-primary">Ver Viagens Disponíveis</a>
+                </div>
+            </div>
+
+            <!-- Informações Importantes -->
+            <div class="card" style="margin-top: 2rem; background: #eff6ff; border-color: #bfdbfe;">
+                <div class="card-header">
+                    <div class="card-icon" style="background: #3b82f6;">ℹ️</div>
+                    <h3 class="card-title">Informações Importantes</h3>
+                </div>
+                <div class="card-content">
+                    <ul style="padding-left: 1rem; line-height: 1.8;">
+                        <li><strong>Reservas Virtuais:</strong> Garantem seu lugar, mas devem ser confirmadas no terminal físico.</li>
+                        <li><strong>Confirmação:</strong> Apresente-se no terminal com documento de identidade para confirmar.</li>
+                        <li><strong>Antecedência:</strong> Chegue pelo menos 30 minutos antes da partida.</li>
+                        <li><strong>Cancelamento:</strong> Reservas virtuais podem ser canceladas online até a confirmação.</li>
+                        <li><strong>Pagamento:</strong> Será realizado no momento da confirmação no terminal.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: var(--text-primary); color: white; padding: 2rem 0; margin-top: 4rem;">
+        <div class="container text-center">
+            <div class="flex justify-center items-center gap-2 mb-3">
+                <div class="logo-icon">🚌</div>
+                <span style="font-weight: 600;">Terminal de Ônibus - Beira</span>
+            </div>
+            <p style="opacity: 0.8;">© 2025 Terminal Interprovincial da Beira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/reservas.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viagens - Terminal de Ônibus</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">🚌</div>
+                <div>
+                    <div>Terminal de Ônibus</div>
+                    <div style="font-size: 0.75rem; opacity: 0.8;">Cidade da Beira</div>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html" class="nav-link">Início</a></li>
+                    <li><a href="viagens.html" class="nav-link active">Viagens</a></li>
+                    <!-- Links dinâmicos serão inseridos aqui pelo JavaScript -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="fade-in">
+            <div class="text-center mb-4">
+                <h1 style="font-size: 2.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1rem;">Viagens Disponíveis</h1>
+                <p style="font-size: 1.125rem; color: var(--text-secondary);">Escolha sua viagem e faça sua reserva online. A confirmação será feita no terminal físico.</p>
+            </div>
+
+            <!-- Mensagens de alerta -->
+            <div id="alertContainer"></div>
+
+            <!-- Loading -->
+            <div id="loadingContainer" class="loading">
+                <div class="spinner"></div>
+                <span style="margin-left: 1rem;">Carregando viagens...</span>
+            </div>
+
+            <!-- Lista de Viagens -->
+            <div id="viagensContainer" class="hidden">
+                <!-- As viagens serão carregadas dinamicamente aqui -->
+            </div>
+
+            <!-- Mensagem quando não há viagens -->
+            <div id="noViagensMessage" class="hidden text-center">
+                <div class="card" style="max-width: 500px; margin: 0 auto;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">🚌</div>
+                    <h3 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Nenhuma viagem disponível</h3>
+                    <p style="color: var(--text-secondary);">No momento não há viagens programadas. Volte mais tarde ou entre em contato conosco.</p>
+                </div>
+            </div>
+
+            <!-- Aviso para usuários não logados -->
+            <div id="loginWarning" class="hidden">
+                <div class="alert alert-info">
+                    <span>ℹ️</span>
+                    <div>
+                        <strong>Faça login para reservar:</strong> Para fazer uma reserva, você precisa estar logado no sistema.
+                        <div style="margin-top: 0.5rem;">
+                            <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Fazer Login</a>
+                            <a href="registro.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.875rem; margin-left: 0.5rem;">Criar Conta</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: var(--text-primary); color: white; padding: 2rem 0; margin-top: 4rem;">
+        <div class="container text-center">
+            <div class="flex justify-center items-center gap-2 mb-3">
+                <div class="logo-icon">🚌</div>
+                <span style="font-weight: 600;">Terminal de Ônibus - Beira</span>
+            </div>
+            <p style="opacity: 0.8;">© 2025 Terminal Interprovincial da Beira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/viagens.js"></script>
+</body>
+</html>
